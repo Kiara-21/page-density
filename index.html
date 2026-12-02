@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Густина речовини — інструкційні картки (7 клас)</title>
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f3f6fb;--card:#fff;--ink:#1c2433;--mut:#5b6678;--acc:#2563eb;--accbg:#e8f0ff;--ok:#0f7b4a;--okbg:#e6f6ee;--warn:#b45309;--warnbg:#fff4e0;--line:#d7deea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12161f;--card:#1b2130;--ink:#e8ecf4;--mut:#9aa6bb;--acc:#7aa7ff;--accbg:#22304f;--ok:#5fd39a;--okbg:#17332a;--warn:#f0b259;--warnbg:#3a2d17;--line:#2d3650}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12161f;--card:#1b2130;--ink:#e8ecf4;--mut:#9aa6bb;--acc:#7aa7ff;--accbg:#22304f;--ok:#5fd39a;--okbg:#17332a;--warn:#f0b259;--warnbg:#3a2d17;--line:#2d3650}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:820px;margin:0 auto;padding:16px}
+h1{font-size:1.6rem;margin:8px 0 4px}
+.sub{color:var(--mut);margin:0 0 16px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px 20px;margin:0 0 18px;break-inside:avoid;page-break-inside:avoid}
+.card h2{margin:0 0 10px;font-size:1.25rem;display:flex;gap:10px;align-items:center}
+.num{background:var(--acc);color:#fff;border-radius:50%;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;flex:none}
+.box{background:var(--accbg);border-left:5px solid var(--acc);border-radius:8px;padding:10px 14px;margin:10px 0}
+.key{background:var(--okbg);border-left:5px solid var(--ok)}
+.warn{background:var(--warnbg);border-left:5px solid var(--warn)}
+.box b.t{display:block;margin-bottom:2px}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:left}
+th{background:var(--accbg)}
+.wide{overflow-x:auto}
+ul,ol{margin:6px 0;padding-left:22px}
+.sol{border:1px dashed var(--line);border-radius:10px;padding:8px 14px;margin:8px 0;overflow-x:auto}
+.ans{color:var(--ok);font-weight:600}
+mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
+@media print{body{background:#fff;color:#000;font-size:13px}.card{break-inside:avoid;border-color:#999}main{padding:0}:root{--bg:#fff}}
+</style>
+</head>
+<body>
+<main>
+<h1>⚖️ Густина речовини</h1>
+<p class="sub">Фізика, 7 клас · інструкційні картки</p>
+
+<section class="card">
+<h2><span class="num">1</span> Що таке об’єм?</h2>
+<p><b>Об’єм</b> — це скільки місця займає тіло. Позначаємо літерою \(V\).</p>
+<div class="wide"><table>
+<tr><th>Одиниця</th><th>Позначення</th><th>Співвідношення</th></tr>
+<tr><td>кубічний метр</td><td>\(\text{м}^3\)</td><td>\(1\ \text{м}^3 = 1000\ \text{дм}^3\)</td></tr>
+<tr><td>кубічний дециметр</td><td>\(\text{дм}^3\)</td><td>\(1\ \text{дм}^3 = 1\ \text{л}\)</td></tr>
+<tr><td>кубічний сантиметр</td><td>\(\text{см}^3\)</td><td>\(1\ \text{см}^3 = 1\ \text{мл}\)</td></tr>
+</table></div>
+<div class="box"><b class="t">Для переведення в СІ (метри кубічні):</b>
+\[1\ \text{дм}^3 = 0{,}001\ \text{м}^3 \qquad 1\ \text{см}^3 = 0{,}000001\ \text{м}^3 = 10^{-6}\ \text{м}^3\]</div>
+<div class="box key"><b class="t">Запам’ятай про воду:</b>
+\(1\ \text{см}^3\) води має масу \(1\ \text{г}\), а \(1\ \text{дм}^3\) (1 літр) води має масу \(1\ \text{кг}\).</div>
+</section>
+
+<section class="card">
+<h2><span class="num">2</span> Для води</h2>
+<svg viewBox="0 0 560 210" role="img" aria-label="Кубики води з ребром 1 см і 1 дм" style="width:100%;max-width:560px;display:block;margin:6px auto">
+<g stroke="var(--acc)" stroke-width="2" stroke-linejoin="round">
+<polygon points="30,120 44,106 88,106 74,120" fill="var(--accbg)"/>
+<rect x="30" y="120" width="44" height="44" fill="var(--accbg)" fill-opacity=".75"/>
+<polygon points="74,120 88,106 88,150 74,164" fill="var(--accbg)" fill-opacity=".5"/>
+<polygon points="260,50 290,20 400,20 370,50" fill="var(--accbg)"/>
+<rect x="260" y="50" width="110" height="110" fill="var(--accbg)" fill-opacity=".75"/>
+<polygon points="370,50 400,20 400,130 370,160" fill="var(--accbg)" fill-opacity=".5"/>
+</g>
+<g fill="var(--ink)" font-size="16" font-family="system-ui,Arial,sans-serif" text-anchor="middle">
+<text x="52" y="184">ребро 1 см</text>
+<text x="315" y="184">ребро 1 дм</text>
+<text x="52" y="146" font-weight="700">1 см³</text>
+<text x="315" y="112" font-weight="700" font-size="22">1 дм³</text>
+<text x="315" y="136" font-size="15">(1 літр)</text>
+</g>
+</svg>
+<p style="text-align:center;color:var(--mut);margin:0 0 8px;font-size:.9rem">Малюнок не в масштабі: насправді кубик 1 дм набагато більший.</p>
+<div class="wide"><table>
+<tr><th>Кубик води</th><th>Об’єм</th><th>Маса</th></tr>
+<tr><td>ребро \(1\ \text{см}\)</td><td>\(1\ \text{см}^3 = 1\ \text{мл}\)</td><td><b>\(1\ \text{г}\)</b></td></tr>
+<tr><td>ребро \(1\ \text{дм}\)</td><td>\(1\ \text{дм}^3 = 1\ \text{л}\)</td><td><b>\(1\ \text{кг}\)</b></td></tr>
+</table></div>
+<div class="box key"><b class="t">У води все дуже просто: 1 літр води важить 1 кілограм.</b>
+\[1\ \text{дм}^3 = 1000\ \text{см}^3 \ \Rightarrow\ 1000\ \text{г} = 1\ \text{кг}\]</div>
+</section>
+
+<section class="card">
+<h2><span class="num">3</span> Що таке густина?</h2>
+<p>Візьмемо шматок заліза і шматок дерева <b>однакового розміру</b>. Залізний буде набагато важчий. Це тому, що в залізі речовина «упакована щільніше». Цю щільність і описує <b>густина</b>.</p>
+<div class="box key"><b class="t">Густина — це маса одиниці об’єму речовини.</b>
+\[\rho = \frac{m}{V}\]
+де \(\rho\) («ро») — густина, \(m\) — маса тіла, \(V\) — його об’єм.</div>
+<div class="wide"><table>
+<tr><th>Величина</th><th>Літера</th><th>Одиниця в СІ</th><th>Інша одиниця</th></tr>
+<tr><td>густина</td><td>\(\rho\)</td><td>\(\text{кг/м}^3\)</td><td>\(\text{г/см}^3\)</td></tr>
+<tr><td>маса</td><td>\(m\)</td><td>\(\text{кг}\)</td><td>\(\text{г}\)</td></tr>
+<tr><td>об’єм</td><td>\(V\)</td><td>\(\text{м}^3\)</td><td>\(\text{см}^3,\ \text{дм}^3\)</td></tr>
+</table></div>
+<div class="box"><b class="t">Як перейти від г/см³ до кг/м³:</b>
+\[1\ \frac{\text{г}}{\text{см}^3} = 1000\ \frac{\text{кг}}{\text{м}^3}\]
+Наприклад, густина води: \(1\ \text{г/см}^3 = 1000\ \text{кг/м}^3\).</div>
+</section>
+
+<section class="card">
+<h2><span class="num">4</span> Три формули</h2>
+<p>З однієї формули можна отримати ще дві. Закрий пальцем те, що шукаєш:</p>
+<div class="box key">
+\[\rho = \frac{m}{V} \qquad\quad m = \rho \cdot V \qquad\quad V = \frac{m}{\rho}\]</div>
+<ul>
+<li>шукаєш <b>густину</b> → масу ділимо на об’єм;</li>
+<li>шукаєш <b>масу</b> → густину множимо на об’єм;</li>
+<li>шукаєш <b>об’єм</b> → масу ділимо на густину.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2><span class="num">5</span> Таблиця густин</h2>
+<div class="wide"><table>
+<tr><th>Речовина</th><th>\(\rho,\ \text{кг/м}^3\)</th><th>\(\rho,\ \text{г/см}^3\)</th></tr>
+<tr><td>Повітря</td><td>1,29</td><td>0,00129</td></tr>
+<tr><td>Сосна (дерево)</td><td>400</td><td>0,4</td></tr>
+<tr><td>Лід</td><td>900</td><td>0,9</td></tr>
+<tr><td>Олія соняшникова</td><td>900</td><td>0,9</td></tr>
+<tr><td>Вода</td><td>1000</td><td>1</td></tr>
+<tr><td>Алюміній</td><td>2700</td><td>2,7</td></tr>
+<tr><td>Залізо, сталь</td><td>7800</td><td>7,8</td></tr>
+<tr><td>Мідь</td><td>8900</td><td>8,9</td></tr>
+<tr><td>Свинець</td><td>11300</td><td>11,3</td></tr>
+<tr><td>Ртуть</td><td>13600</td><td>13,6</td></tr>
+<tr><td>Золото</td><td>19300</td><td>19,3</td></tr>
+</table></div>
+<div class="box"><b class="t">Корисно знати:</b> тіло, густина якого <b>менша</b> за густину води, у воді <b>плаває</b> (лід, дерево, олія). Тіло з густиною <b>більшою</b> — <b>тоне</b> (залізо, мідь).</div>
+</section>
+
+<section class="card">
+<h2><span class="num">6</span> Як розв’язувати задачі</h2>
+<ol>
+<li><b>Дано</b> — випиши всі величини з умови.</li>
+<li><b>Перевір одиниці</b> — переведи в СІ (кг, м³, кг/м³) або тримайся однієї системи (г і см³).</li>
+<li><b>Знайди</b> — що саме треба обчислити.</li>
+<li><b>Запиши формулу</b> для шуканої величини.</li>
+<li><b>Підстав числа</b> і порахуй.</li>
+<li><b>Відповідь</b> — число з одиницею вимірювання.</li>
+</ol>
+<div class="box warn"><b class="t">Часті помилки:</b> забули перевести грами в кілограми; переплутали \(\text{см}^3\) і \(\text{м}^3\); не написали одиниці у відповіді.</div>
+</section>
+</main>
+</body>
+</html>
